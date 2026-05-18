@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Janvi Mokasana - Unity Developer Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .resume {
+      width: 100%;
+      max-width: 1100px;
+      background: #111827;
+      border-radius: 24px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+    }
+
+    .sidebar {
+      background: linear-gradient(180deg, #1e293b, #0f172a);
+      padding: 40px 28px;
+      border-right: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .profile {
+      margin-bottom: 40px;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 8px 14px;
+      background: rgba(99,102,241,0.18);
+      border: 1px solid rgba(99,102,241,0.35);
+      color: #a5b4fc;
+      border-radius: 999px;
+      font-size: 12px;
+      margin-bottom: 18px;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: 34px;
+      line-height: 1.1;
+      margin-bottom: 10px;
+      color: white;
+    }
+
+    .role {
+      color: #94a3b8;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    .section {
+      margin-bottom: 34px;
+    }
+
+    .section-title {
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      color: #818cf8;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+    }
+
+    .contact-item {
+      margin-bottom: 14px;
+      word-break: break-word;
+      color: #d1d5db;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .skill {
+      margin-bottom: 18px;
+    }
+
+    .skill-header {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .bar {
+      width: 100%;
+      height: 10px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 30px;
+      overflow: hidden;
+    }
+
+    .fill {
+      height: 100%;
+      border-radius: 30px;
+      background: linear-gradient(90deg, #6366f1, #8b5cf6);
+    }
+
+    .tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tool {
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.06);
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+
+    .main {
+      padding: 42px;
+    }
+
+    .hero {
+      margin-bottom: 40px;
+    }
+
+    .hero h2 {
+      font-size: 28px;
+      margin-bottom: 14px;
+      color: white;
+    }
+
+    .hero p {
+      line-height: 1.9;
+      color: #cbd5e1;
+      font-size: 15px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+
+    .job-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .job-title h3 {
+      font-size: 22px;
+      color: white;
+    }
+
+    .job-title span {
+      color: #a5b4fc;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    .company {
+      color: #94a3b8;
+      margin-bottom: 18px;
+      font-size: 15px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 12px;
+      line-height: 1.8;
+      color: #dbe4f0;
+      font-size: 15px;
+    }
+
+    .project {
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .project h4 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .project p {
+      color: #cbd5e1;
+      line-height: 1.8;
+      margin-bottom: 12px;
+      font-size: 15px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .project-tag {
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(99,102,241,0.16);
+      color: #c7d2fe;
+      font-size: 12px;
+    }
+
+    .education-card {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .education-card h3 {
+      font-size: 20px;
+      margin-bottom: 8px;
+      color: white;
+    }
+
+    .education-card p {
+      color: #cbd5e1;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 900px) {
+      body {
+        padding: 20px;
+      }
+
+      .resume {
+        grid-template-columns: 1fr;
+      }
+
+      .main {
+        padding: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="resume">
+
+    <aside class="sidebar">
+      <div class="profile">
+        <div class="tag">UNITY DEVELOPER</div>
+        <h1>Janvi<br>Mokasana</h1>
+        <p class="role">
+          Unity Developer & Programmer focused on educational games, interactive learning systems, and 3D simulations.
+        </p>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Contact</div>
+
+        <div class="contact-item">
+          📧 janvimokasana02@gmail.com
+        </div>
+
+        <div class="contact-item">
+          🌐 linkedin.com/in/janvi-mokasana
+        </div>
+
+        <div class="contact-item">
+          📍 Gujarat, India
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Skills</div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>Unity 3D</span>
+            <span>95%</span>
+          </div>
+          <div class="bar"><div class="fill" style="width:95%"></div></div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>C# Programming</span>
+            <span>90%</span>
+          </div>
+          <div class="bar"><div class="fill" style="width:90%"></div></div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>Educational Games</span>
+            <span>88%</span>
+          </div>
+          <div class="bar"><div class="fill" style="width:88%"></div></div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>3D Simulation</span>
+            <span>84%</span>
+          </div>
+          <div class="bar"><div class="fill" style="width:84%"></div></div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>Game UI Systems</span>
+            <span>80%</span>
+          </div>
+          <div class="bar"><div class="fill" style="width:80%"></div></div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Tools</div>
+
+        <div class="tools">
+          <div class="tool">Unity Hub</div>
+          <div class="tool">Visual Studio</div>
+          <div class="tool">Git</div>
+          <div class="tool">Blender</div>
+          <div class="tool">Photoshop</div>
+          <div class="tool">Android SDK</div>
+          <div class="tool">Trello</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Languages</div>
+
+        <div class="contact-item">English — Professional</div>
+        <div class="contact-item">Hindi — Native</div>
+        <div class="contact-item">Gujarati — Native</div>
+      </div>
+    </aside>
+
+    <main class="main">
+
+      <section class="hero">
+        <h2>Professional Summary</h2>
+        <p>
+          Unity Developer with more than 2 years of experience creating educational learning games and interactive 3D simulation experiences using Unity and C#. Skilled in gameplay systems, UI interaction, game logic, and curriculum-based learning mechanics. Passionate about building engaging experiences that make learning more visual, interactive, and enjoyable for students.
+        </p>
+      </section>
+
+      <section>
+        <div class="section-title">Experience</div>
+
+        <div class="card">
+          <div class="job-title">
+            <div>
+              <h3>Unity Developer & Programmer</h3>
+              <div class="company">Educational Games & 3D Simulation Development</div>
+            </div>
+
+            <span>2023 – Present</span>
+          </div>
+
+          <ul>
+            <li>Developed educational learning games using Unity 3D and C# focused on mathematics, logic, and interactive classroom activities.</li>
+
+            <li>Created 3D simulation systems and gameplay mechanics for interactive student learning experiences.</li>
+
+            <li>Worked on responsive UI systems, animations, particle effects, and touch interactions for Android and desktop platforms.</li>
+
+            <li>Implemented game logic, scoring systems, progression mechanics, and reusable gameplay modules.</li>
+
+            <li>Collaborated with designers and content teams to convert educational concepts into engaging gameplay experiences.</li>
+
+            <li>Optimized Unity scenes and assets to improve performance across different devices.</li>
+          </ul>
+
+          <div class="project">
+            <h4>Interactive Math Learning Game</h4>
+            <p>
+              Built a curriculum-based Unity learning game with animated interactions, tracing mechanics, problem-solving activities, and reward systems designed for young learners.
+            </p>
+
+            <div class="tags">
+              <div class="project-tag">Unity 3D</div>
+              <div class="project-tag">C#</div>
+              <div class="project-tag">Educational Game</div>
+              <div class="project-tag">Game UI</div>
+            </div>
+          </div>
+
+          <div class="project">
+            <h4>3D Educational Simulation</h4>
+            <p>
+              Developed interactive 3D learning simulations with user interaction systems, visual feedback, animations, and object-based educational activities.
+            </p>
+
+            <div class="tags">
+              <div class="project-tag">3D Simulation</div>
+              <div class="project-tag">Unity Physics</div>
+              <div class="project-tag">Interactive Systems</div>
+              <div class="project-tag">EdTech</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-title">Education</div>
+
+        <div class="card education-card">
+          <div>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p>
+              Computer Applications & Programming
+            </p>
+          </div>
+
+          <span style="color:#a5b4fc; font-size:14px;">Graduated</span>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
